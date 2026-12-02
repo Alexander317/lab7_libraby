@@ -1,0 +1,13 @@
+# Compiled binaries and debug symbols
+library
+main
+checks
+*.o
+*.out
+*.dSYM/
+
+# Local scratch file
+checks.c
+
+# macOS metadata
+.DS_Store
